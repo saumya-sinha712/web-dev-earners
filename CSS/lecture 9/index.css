@@ -1,0 +1,84 @@
+/* * {
+    color: orange;
+} */
+
+
+
+span {
+    color: purple;
+}
+
+h3 {
+color: rgb(154, 205, 50);
+}
+
+/* a, li {
+    color: orange;
+} */
+
+.hello {
+    color: brown;
+}
+
+.hello2{
+    background-color:plum;
+}
+#nihal {
+     color: pink;
+     background-color: aqua;
+} 
+
+
+/* 
+div p { 
+color: blue;
+} */
+
+/* 
+div > p {
+    color: blue;
+} */
+
+/* a + p {
+     color: blue;
+} */
+
+a ~ p {
+    color: blue;
+}
+
+#nihal:hover {
+    background-color: red;
+}
+/* 
+li:hover {
+    color: red;
+} */
+
+li:first-child :{
+    color: green;
+}
+
+/* li:last-child {
+    color: green;
+} */
+
+li:nth-child (2n + 3) {
+    color: blueviolet;
+}
+
+h1::after {
+    content: " ji";
+}
+
+h1::first-letter {
+    color: blue;
+}
+/* h1::before {
+    content: " Hii ";
+} */
+
+h1::selection{
+    color: black;
+    background-color: red;
+}

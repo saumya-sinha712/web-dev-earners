@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#flex-container {
+    display: flex;
+    flex-direction: row;
+    border: 1px solid red;
+    min-height: 50vh;
+    justify-content: center;
+    align-items: center;
+    width: 50vw;
+    margin: auto;
+    /* gap: 20px; */
+    /* flex-direction: column;
+    justify-content: center;
+    align-items: center; */
+    flex-wrap: wrap;
+    /* overflow: scroll; */
+    /* justify-content: space-around; */
+    /* justify-content: space-between; */
+    /* justify-content: space-evenly; */
+
+}
+
+.flex-items {
+    background-color: rgb(188, 134, 238);
+    border: 1px solid black;
+    /* width: 100px; */
+    height: 100px;
+    /* flex-grow: 1; */
+    /* flex-shrink: 0;
+    flex-basis: 200px; */
+
+    /* flex: 1 1 240px; */
+
+    flex: 1;
+
+}
+
+.items3 {
+    /* flex-grow: 1; */
+    align-self: flex-end;
+}
+
+/* .items2 {
+    flex-grow: 3;
+} */

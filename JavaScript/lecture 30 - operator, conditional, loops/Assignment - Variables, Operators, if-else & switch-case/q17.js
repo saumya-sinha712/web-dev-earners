@@ -1,0 +1,19 @@
+let salary = 20000;
+let experience = 2;
+
+let bonus;
+
+if (experience >= 10) {
+    bonus = salary * 20 / 100;
+} else if (experience >= 5) {
+    bonus = salary * 10 / 100
+} else if (experience >= 2) {
+    bonus = salary * 5 / 100
+} else {
+    bonus = 0
+}
+
+let finalSalary = salary + bonus
+console.log( "orignal salary=", salary );
+console.log( "bonus=", bonus );
+console.log( "Final salary=", finalSalary);

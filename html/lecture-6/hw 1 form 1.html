@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 style="text-align: center;">Novell Services Login</h1>
+    <div>
+
+        <label for="Username"> Username :</label>
+        <input type="username" id="username" required>
+
+        <br><br>
+
+        <label for="Password"> Password :</label>
+        <input type="password" id="Password" required>
+
+        <br><br>
+        <label for="City of Employment"> City of Employment:</label>
+        <input type="City of Employment" id="City of Employment" required>
+
+        <br><br>
+
+        <label for="Web server"> Web server :</label>
+        <select name="Web server" id="Web server">
+            <option value="" disabled selected hidden>choose a server</option>
+            <option value="vivo"> Vivo</option>
+            <option value="galaxy"> galaxy</option>
+            <option value="samsung">samsung</option>
+            <option value="airtel">airtel</option>
+        </select>
+
+        <br><br>
+
+        <label for="role">Please specify your role:</label>
+        <br>
+        <input type="radio" id="admin" name="role" required>
+        <label for="admin"> Admin</label>
+        <br>
+        <input type="radio" id="emgineer" name="role" required>
+        <label for="engineer"> Engineer</label>
+        <br>
+        <input type="radio" id="manager" name="role" required>
+        <label for="manager"> Manager</label>
+        <br>
+        <input type="radio" id="Guest" name="role" required>
+        <label for="guest"> Guest</label>
+
+        <br><br>
+
+        <label for="following">Single Sign-on to the following:</label>
+        <br>
+        <input type="checkbox" id="mall" required>
+        <label for="mall"> Mall</label>
+        <br>
+        <input type="checkbox" id="payroll">
+        <label for="payroll"> Payroll</label>
+        <br>
+        <input type="checkbox" id="Self-service">
+        <label for="self-service"> Self-service</label>
+        <br><br>
+        <button type="submit">Login</button>
+        <button type="submit">Reset</button>
+
+
+    </div>
+</body>
+
+</html>

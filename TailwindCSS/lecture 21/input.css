@@ -1,0 +1,10 @@
+@import "tailwindcss"; /*node module */
+
+@theme {
+    --color-red-59 : #523442;
+    --color-brand : #896589;
+}
+
+@theme {
+    --color-blue-65 : #498155
+}
