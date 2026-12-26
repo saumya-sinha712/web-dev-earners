@@ -1,8 +1,9 @@
 console.log( "5" + 4);
 console.log("2" * 5);
 console.log(5 - "10");
-console.log(true + 1);
+console.log(true + 1); // true => 1, false => 0
 console.log(true - true);
+console.log(false - true);
 console.log([] + []);
 console.log([] + []);
 
